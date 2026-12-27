@@ -4,7 +4,7 @@ Welcome to my C++ Basics repository!
 
 This repository contains my daily C++ programming practice, starting from the fundamentals and gradually progressing towards advanced concepts.
 
-My goal is to improve my programming skills, logical thinking, and problem-solving abilities by writing 5 C++ programs every day.
+My goal is to improve my programming skills, logical thinking, and problem-solving abilities by writing **5 C++ programs every day**.
 
 ## 📚 Day 1 – Basic Programs
 
@@ -15,6 +15,16 @@ My goal is to improve my programming skills, logical thinking, and problem-solvi
 | 3 | Arithmetic Operations | 3.cpp | Arithmetic operators |
 | 4 | Even or Odd | 4.cpp | If-else, modulus operator |
 | 5 | Largest of Two Numbers | 5.cpp | Conditional statements, comparison operators |
+
+## 📚 Day 2 – Conditional Statements and Loops
+
+| No. | Program Name | Filename | Concepts Covered |
+|---|---|---|---|
+| 6 | Positive, Negative or Zero | 6.cpp | If-else-if |
+| 7 | Largest of Three Numbers | 7.cpp | Logical operators, nested conditions |
+| 8 | Leap Year | 8.cpp | Logical operators, conditional statements |
+| 9 | Simple Calculator | 9.cpp | Switch statement, arithmetic operators |
+| 10 | Print Numbers from 1 to N | 10.cpp | For loop |
 
 ## 🛠️ Technologies Used
 
@@ -31,13 +41,13 @@ My goal is to improve my programming skills, logical thinking, and problem-solvi
 
 **Step 3:** Open the terminal.
 
-**Step 4:** Compile the program:
+**Step 4:** Compile a program:
 
 ```bash
 g++ 1.cpp -o 1
 ```
 
-**Step 5:** Run the program:
+**Step 5:** Run the program on Windows:
 
 ```bash
 .\1.exe
@@ -52,6 +62,7 @@ Change the filename to run other programs.
 - Practice input and output operations.
 - Understand operators and expressions.
 - Master conditional statements.
+- Learn loops and iterations.
 - Improve logical thinking and problem-solving skills.
 
 ## 📈 Daily Progress
@@ -59,8 +70,10 @@ Change the filename to run other programs.
 | Day | Programs Completed | Status |
 |---|---|---|
 | Day 1 | 1–5 | ✅ Completed |
-| Day 2 | 6–10 | ⏳ Upcoming |
+| Day 2 | 6–10 | ✅ Completed |
 | Day 3 | 11–15 | ⏳ Upcoming |
+
+**Total Programs Completed: 10**
 
 ## 🚀 Future Topics
 
@@ -80,6 +93,6 @@ Change the filename to run other programs.
 
 ## 👨‍💻 About This Repository
 
-This is my personal C++ learning journey. I will consistently upload 5 programs every day, starting from basic concepts and moving towards advanced programming.
+This is my personal C++ learning journey. I consistently upload 5 programs every day, starting from basic concepts and moving towards advanced programming.
 
 **Consistency + Practice = Progress!** 💻
