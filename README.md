@@ -21,10 +21,20 @@ My goal is to improve my programming skills, logical thinking, and problem-solvi
 | No. | Program Name | Filename | Concepts Covered |
 |---|---|---|---|
 | 6 | Positive, Negative or Zero | 6.cpp | If-else-if |
-| 7 | Largest of Three Numbers | 7.cpp | Logical operators, nested conditions |
-| 8 | Leap Year | 8.cpp | Logical operators, conditional statements |
+| 7 | Largest of Three Numbers | 7.cpp | Logical operators, conditional statements |
+| 8 | Leap Year | 8.cpp | Logical operators |
 | 9 | Simple Calculator | 9.cpp | Switch statement, arithmetic operators |
 | 10 | Print Numbers from 1 to N | 10.cpp | For loop |
+
+## 📚 Day 3 – Loops and Mathematical Programs
+
+| No. | Program Name | Filename | Concepts Covered |
+|---|---|---|---|
+| 11 | Sum of First N Natural Numbers | 11.cpp | For loop, accumulation |
+| 12 | Multiplication Table | 12.cpp | For loop, multiplication |
+| 13 | Factorial of a Number | 13.cpp | For loop, factorial logic |
+| 14 | Reverse a Number | 14.cpp | While loop, modulus, division |
+| 15 | Count the Number of Digits | 15.cpp | While loop, digit counting |
 
 ## 🛠️ Technologies Used
 
@@ -63,6 +73,7 @@ Change the filename to run other programs.
 - Understand operators and expressions.
 - Master conditional statements.
 - Learn loops and iterations.
+- Solve mathematical programming problems.
 - Improve logical thinking and problem-solving skills.
 
 ## 📈 Daily Progress
@@ -71,9 +82,10 @@ Change the filename to run other programs.
 |---|---|---|
 | Day 1 | 1–5 | ✅ Completed |
 | Day 2 | 6–10 | ✅ Completed |
-| Day 3 | 11–15 | ⏳ Upcoming |
+| Day 3 | 11–15 | ✅ Completed |
+| Day 4 | 16–20 | ⏳ Upcoming |
 
-**Total Programs Completed: 10**
+**Total Programs Completed: 15**
 
 ## 🚀 Future Topics
 
