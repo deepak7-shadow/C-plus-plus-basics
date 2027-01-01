@@ -36,6 +36,16 @@ My goal is to improve my programming skills, logical thinking, and problem-solvi
 | 14 | Reverse a Number | 14.cpp | While loop, modulus, division |
 | 15 | Count the Number of Digits | 15.cpp | While loop, digit counting |
 
+## 📚 Day 4 – Number-Based Programs
+
+| No. | Program Name | Filename | Concepts Covered |
+|---|---|---|---|
+| 16 | Palindrome Number | 16.cpp | While loop, number reversal |
+| 17 | Prime Number Check | 17.cpp | Loops, conditions, Boolean variables |
+| 18 | Prime Numbers from 1 to N | 18.cpp | Nested loops, prime logic |
+| 19 | Sum of Digits | 19.cpp | While loop, modulus, division |
+| 20 | Fibonacci Series | 20.cpp | For loop, variable swapping |
+
 ## 🛠️ Technologies Used
 
 - Language: C++
@@ -74,6 +84,7 @@ Change the filename to run other programs.
 - Master conditional statements.
 - Learn loops and iterations.
 - Solve mathematical programming problems.
+- Understand number-based logic.
 - Improve logical thinking and problem-solving skills.
 
 ## 📈 Daily Progress
@@ -83,9 +94,10 @@ Change the filename to run other programs.
 | Day 1 | 1–5 | ✅ Completed |
 | Day 2 | 6–10 | ✅ Completed |
 | Day 3 | 11–15 | ✅ Completed |
-| Day 4 | 16–20 | ⏳ Upcoming |
+| Day 4 | 16–20 | ✅ Completed |
+| Day 5 | 21–25 | ⏳ Upcoming |
 
-**Total Programs Completed: 15**
+**Total Programs Completed: 20**
 
 ## 🚀 Future Topics
 
